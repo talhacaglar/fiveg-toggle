@@ -9,13 +9,18 @@
         android:pathData="M0,0 H108 V108 H0 Z" />
     <path
         android:strokeColor="#FFFFFF"
-        android:strokeWidth="4"
+        android:strokeWidth="3.5"
         android:fillColor="#00000000"
-        android:pathData="M14,14 H94 V94 H14 Z" />
+        android:pathData="M24,14 H84 A10,10 0 0,1 94,24 V84 A10,10 0 0,1 84,94 H24 A10,10 0 0,1 14,84 V24 A10,10 0 0,1 24,14 Z" />
     <path
         android:fillColor="#FFFFFF"
-        android:pathData="M24,33 H50 V41 H33 V49 H44 C50,49 54,53 54,60 C54,68 49,75 39,75 C31,75 25,71 23,65 L31,62 C32,65 35,67 39,67 C43,67 45,64 45,60 C45,57 43,55 39,55 H24 Z" />
+        android:pathData="M25,27 H49 V34 H33 V41 H43 C49,41 53,45 53,51 C53,58 48,64 39,64 C32,64 26,60 24,55 L31,52 C32,55 35,57 39,57 C43,57 45,54 45,51 C45,48 43,46 39,46 H25 Z" />
     <path
         android:fillColor="#FFFFFF"
-        android:pathData="M74,32 C82,32 87,36 90,42 L82,46 C80,42 78,40 74,40 C68,40 64,45 64,53.5 C64,62 68,67 74.5,67 C79,67 82,64 83,59 H74 V52 H91 V74 H84 L83.5,69 C81,73 77.5,75 73,75 C62.5,75 55,66.5 55,53.5 C55,40.5 63,32 74,32 Z" />
+        android:pathData="M71,26 C78,26 83,30 85,35 L78,38 C77,35 74,33 71,33 C65,33 62,38 62,45 C62,53 65,57 71.5,57 C75.5,57 78,54 79,50 H71 V44 H86 V63 H80 L79.5,59 C77.5,62 74,64 70,64 C60.5,64 54,56.5 54,45 C54,33.5 61,26 71,26 Z" />
+    <!-- 4-bar rising RF signal indicator -->
+    <path android:fillColor="#555555" android:pathData="M34,79 H41 V83 H34 Z" />
+    <path android:fillColor="#555555" android:pathData="M45,76 H52 V83 H45 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M56,73 H63 V83 H56 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M67,70 H74 V83 H67 Z" />
 </vector>
