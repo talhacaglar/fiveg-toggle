@@ -78,27 +78,27 @@ public class NetworkModeWidgetProvider extends AppWidgetProvider {
         if (busy) {
             rv.setInt(R.id.widget_root, "setBackgroundResource", R.drawable.bg_widget_off);
             rv.setTextViewText(R.id.widget_badge, "...");
-            rv.setTextColor(R.id.widget_badge, Color.parseColor("#E6EDF3"));
-            rv.setTextViewText(R.id.widget_label, "Geçiliyor");
-            rv.setTextColor(R.id.widget_label, Color.parseColor("#94A3B8"));
+            rv.setTextColor(R.id.widget_badge, Color.WHITE);
+            rv.setTextViewText(R.id.widget_label, "BEKLE");
+            rv.setTextColor(R.id.widget_label, Color.parseColor("#B0B0B0"));
         } else if (mode == NetworkMode.NR_LTE) {
             rv.setInt(R.id.widget_root, "setBackgroundResource", R.drawable.bg_widget_on);
             rv.setTextViewText(R.id.widget_badge, "5G");
-            rv.setTextColor(R.id.widget_badge, Color.parseColor("#34D399"));
-            rv.setTextViewText(R.id.widget_label, "5G + 4.5G");
-            rv.setTextColor(R.id.widget_label, Color.parseColor("#D1FAE5"));
+            rv.setTextColor(R.id.widget_badge, Color.BLACK);
+            rv.setTextViewText(R.id.widget_label, "5G+4.5G");
+            rv.setTextColor(R.id.widget_label, Color.BLACK);
         } else if (mode == NetworkMode.NR_ONLY) {
             rv.setInt(R.id.widget_root, "setBackgroundResource", R.drawable.bg_widget_sa);
             rv.setTextViewText(R.id.widget_badge, "5G SA");
-            rv.setTextColor(R.id.widget_badge, Color.parseColor("#FBBF24"));
-            rv.setTextViewText(R.id.widget_label, "Sadece 5G");
-            rv.setTextColor(R.id.widget_label, Color.parseColor("#FEF3C7"));
+            rv.setTextColor(R.id.widget_badge, Color.BLACK);
+            rv.setTextViewText(R.id.widget_label, "SADECE 5G");
+            rv.setTextColor(R.id.widget_label, Color.BLACK);
         } else {
             rv.setInt(R.id.widget_root, "setBackgroundResource", R.drawable.bg_widget_off);
             rv.setTextViewText(R.id.widget_badge, "2G–5G");
-            rv.setTextColor(R.id.widget_badge, Color.parseColor("#E6EDF3"));
-            rv.setTextViewText(R.id.widget_label, "Otomatik");
-            rv.setTextColor(R.id.widget_label, Color.parseColor("#94A3B8"));
+            rv.setTextColor(R.id.widget_badge, Color.WHITE);
+            rv.setTextViewText(R.id.widget_label, "OTOMATİK");
+            rv.setTextColor(R.id.widget_label, Color.parseColor("#B0B0B0"));
         }
         return rv;
     }
