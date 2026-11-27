@@ -1,0 +1,18 @@
+# Build artifacts & fetched Maven dependencies
+build/
+deps/
+
+# Local signing & IDE files
+*.jks
+*.keystore
+.idea/
+.vscode/
+.DS_Store
+
+# Local agent workflow files
+AGENTS.md
+CLAUDE.md
+Notes.md
+Backlog.md
+Backlog-Log.md
+reports/
